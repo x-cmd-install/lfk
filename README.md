@@ -14,11 +14,11 @@ x install lfk
 
 ## Code insight
 
-Total: **299,565** lines of code across **1622** files in the top 5 languages.
+Total: **301,139** lines of code across **1627** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 298,107 | 48,145 | 38,101 | 1616 |
+| Go | 299,681 | 48,207 | 38,321 | 1621 |
 | Json | 1,145 | 0 | 0 | 2 |
 | Yaml | 126 | 662 | 57 | 2 |
 | Makefile | 106 | 9 | 15 | 1 |
@@ -41,51 +41,51 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v0.19.23` (2026-12-01)
-- **Last commit**: 2026-12-01
+- **Latest**: `v0.19.24` (2026-12-08)
+- **Last commit**: 2026-12-08
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 947 · **Forks**: 42 · **Open issues**: 151 · **Contributors**: 21
+- **Stars**: 949 · **Forks**: 42 · **Open issues**: 151 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 198 · **Merged PRs**: 779 · **Open PRs**: 1 · **Closed issues**: 149 · **Open issues**: 2 · **Commits**: 1292
+- **Releases**: 199 · **Merged PRs**: 782 · **Open PRs**: 1 · **Closed issues**: 149 · **Open issues**: 2 · **Commits**: 1295
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 8 | 48 | 0 | 5 | 1 | 48 |
-| last60d | 2026-10-07 | 20 | 104 | 0 | 17 | 1 | 104 |
-| 90d | 2026-09-07 | 31 | 200 | 0 | 31 | 1 | 202 |
-| last180d | 2026-06-09 | 83 | 489 | 0 | 60 | 1 | 492 |
-| 360d | 2025-12-11 | 100 | 779 | 1 | 149 | 2 | 1265 |
-| last720d | 2024-12-16 | 100 | 779 | 1 | 149 | 2 | 1292 |
+| 30d | 2026-11-08 | 9 | 48 | 0 | 4 | 1 | 39 |
+| last60d | 2026-10-09 | 21 | 107 | 0 | 17 | 1 | 101 |
+| 90d | 2026-09-09 | 31 | 185 | 0 | 30 | 1 | 150 |
+| last180d | 2026-06-11 | 82 | 472 | 0 | 55 | 1 | 456 |
+| 360d | 2025-12-13 | 100 | 782 | 1 | 149 | 2 | 1268 |
+| last720d | 2024-12-18 | 100 | 782 | 1 | 149 | 2 | 1295 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/janosmiko/lfk/releases/download/v0.19.23/checksums.txt) | 1.6 KiB | `other` |
-| [checksums.txt.sigstore](https://github.com/janosmiko/lfk/releases/download/v0.19.23/checksums.txt.sigstore) | 9.8 KiB | `other` |
-| [lfk_0.19.23_darwin_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_darwin_amd64.zip) | 20.7 MiB | `native/darwin/x64` |
-| [lfk_0.19.23_darwin_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_darwin_amd64.zip.sbom.json) | 120.0 KiB | `native/darwin/x64` |
-| [lfk_0.19.23_darwin_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_darwin_arm64.zip) | 19.2 MiB | `native/darwin/arm64` |
-| [lfk_0.19.23_darwin_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_darwin_arm64.zip.sbom.json) | 120.0 KiB | `native/darwin/arm64` |
-| [lfk_0.19.23_linux_amd64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_amd64.deb) | 20.3 MiB | `native/linux/x64` |
-| [lfk_0.19.23_linux_amd64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_amd64.rpm) | 21.1 MiB | `native/linux/x64` |
-| [lfk_0.19.23_linux_amd64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_amd64.tar.gz) | 20.3 MiB | `native/linux/x64` |
-| [lfk_0.19.23_linux_amd64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_amd64.tar.gz.sbom.json) | 120.2 KiB | `native/linux/x64` |
-| [lfk_0.19.23_linux_arm64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_arm64.deb) | 18.2 MiB | `native/linux/arm64` |
-| [lfk_0.19.23_linux_arm64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_arm64.rpm) | 18.8 MiB | `native/linux/arm64` |
-| [lfk_0.19.23_linux_arm64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_arm64.tar.gz) | 18.2 MiB | `native/linux/arm64` |
-| [lfk_0.19.23_linux_arm64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_linux_arm64.tar.gz.sbom.json) | 120.2 KiB | `native/linux/arm64` |
-| [lfk_0.19.23_windows_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_amd64.zip) | 21.0 MiB | `native/win/x64` |
-| [lfk_0.19.23_windows_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_amd64.zip.sbom.json) | 121.6 KiB | `native/win/x64` |
-| [lfk_0.19.23_windows_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_arm64.zip) | 18.4 MiB | `native/win/arm64` |
-| [lfk_0.19.23_windows_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.23/lfk_0.19.23_windows_arm64.zip.sbom.json) | 121.6 KiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/janosmiko/lfk/releases/download/v0.19.24/checksums.txt) | 1.6 KiB | `other` |
+| [checksums.txt.sigstore](https://github.com/janosmiko/lfk/releases/download/v0.19.24/checksums.txt.sigstore) | 9.7 KiB | `other` |
+| [lfk_0.19.24_darwin_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_darwin_amd64.zip) | 20.8 MiB | `native/darwin/x64` |
+| [lfk_0.19.24_darwin_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_darwin_amd64.zip.sbom.json) | 120.0 KiB | `native/darwin/x64` |
+| [lfk_0.19.24_darwin_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_darwin_arm64.zip) | 19.3 MiB | `native/darwin/arm64` |
+| [lfk_0.19.24_darwin_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_darwin_arm64.zip.sbom.json) | 120.0 KiB | `native/darwin/arm64` |
+| [lfk_0.19.24_linux_amd64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_amd64.deb) | 20.3 MiB | `native/linux/x64` |
+| [lfk_0.19.24_linux_amd64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_amd64.rpm) | 21.1 MiB | `native/linux/x64` |
+| [lfk_0.19.24_linux_amd64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_amd64.tar.gz) | 20.4 MiB | `native/linux/x64` |
+| [lfk_0.19.24_linux_amd64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_amd64.tar.gz.sbom.json) | 120.2 KiB | `native/linux/x64` |
+| [lfk_0.19.24_linux_arm64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_arm64.deb) | 18.2 MiB | `native/linux/arm64` |
+| [lfk_0.19.24_linux_arm64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_arm64.rpm) | 18.8 MiB | `native/linux/arm64` |
+| [lfk_0.19.24_linux_arm64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_arm64.tar.gz) | 18.3 MiB | `native/linux/arm64` |
+| [lfk_0.19.24_linux_arm64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_linux_arm64.tar.gz.sbom.json) | 120.2 KiB | `native/linux/arm64` |
+| [lfk_0.19.24_windows_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_amd64.zip) | 21.0 MiB | `native/win/x64` |
+| [lfk_0.19.24_windows_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_amd64.zip.sbom.json) | 121.6 KiB | `native/win/x64` |
+| [lfk_0.19.24_windows_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_arm64.zip) | 18.4 MiB | `native/win/arm64` |
+| [lfk_0.19.24_windows_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.24/lfk_0.19.24_windows_arm64.zip.sbom.json) | 121.6 KiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -96,4 +96,4 @@ Install metadata for lfk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:58:56Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T13:04:33Z._
