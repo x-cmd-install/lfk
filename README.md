@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 8 | 39 | 0 | 3 | 0 | 39 |
-| last60d | 2026-10-12 | 21 | 107 | 0 | 18 | 0 | 101 |
-| 90d | 2026-09-12 | 28 | 160 | 0 | 29 | 0 | 150 |
-| last180d | 2026-06-14 | 79 | 463 | 0 | 54 | 0 | 456 |
-| 360d | 2025-12-16 | 100 | 782 | 1 | 150 | 1 | 1268 |
-| last720d | 2024-12-21 | 100 | 782 | 1 | 150 | 1 | 1295 |
+| 30d | 2026-11-12 | 8 | 39 | 0 | 2 | 0 | 39 |
+| last60d | 2026-10-13 | 21 | 100 | 0 | 18 | 0 | 101 |
+| 90d | 2026-09-13 | 28 | 150 | 0 | 29 | 0 | 150 |
+| last180d | 2026-06-15 | 78 | 457 | 0 | 54 | 0 | 456 |
+| 360d | 2025-12-17 | 100 | 782 | 1 | 150 | 1 | 1268 |
+| last720d | 2024-12-22 | 100 | 782 | 1 | 150 | 1 | 1295 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lfk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:42:46Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:59:02Z._
