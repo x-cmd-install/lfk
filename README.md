@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 954 · **Forks**: 42 · **Open issues**: 151 · **Contributors**: 21
+- **Stars**: 955 · **Forks**: 42 · **Open issues**: 151 · **Contributors**: 21
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 9 | 47 | 0 | 2 | 0 | 46 |
-| last60d | 2026-10-16 | 21 | 105 | 0 | 13 | 0 | 89 |
-| 90d | 2026-09-16 | 28 | 150 | 0 | 23 | 0 | 144 |
-| last180d | 2026-06-18 | 76 | 457 | 0 | 54 | 0 | 442 |
-| 360d | 2025-12-20 | 100 | 793 | 1 | 150 | 1 | 1279 |
-| last720d | 2024-12-25 | 100 | 793 | 1 | 150 | 1 | 1306 |
+| 30d | 2026-11-16 | 8 | 44 | 0 | 2 | 0 | 46 |
+| last60d | 2026-10-17 | 20 | 102 | 0 | 13 | 0 | 89 |
+| 90d | 2026-09-17 | 28 | 143 | 0 | 23 | 0 | 144 |
+| last180d | 2026-06-19 | 76 | 455 | 0 | 54 | 0 | 442 |
+| 360d | 2025-12-21 | 100 | 793 | 1 | 150 | 1 | 1279 |
+| last720d | 2024-12-26 | 100 | 793 | 1 | 150 | 1 | 1306 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lfk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T21:45:31Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:35:20Z._
