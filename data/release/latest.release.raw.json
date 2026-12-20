@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 21915490,
       "digest": "sha256:164063756b158d109f64737f4340313b215cf0081f8c6b0ec888e2606135593d",
-      "download_count": 20,
+      "download_count": 30,
       "created_at": "2026-12-15T18:08:21Z",
       "updated_at": "2026-12-15T18:08:22Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_darwin_amd64.zip"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 20315575,
       "digest": "sha256:4398aab52efcd1080d4be4cf2188ae702fbd04b2e0345533abcda6e1fba01cf4",
-      "download_count": 175,
+      "download_count": 195,
       "created_at": "2026-12-15T18:08:21Z",
       "updated_at": "2026-12-15T18:08:22Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_darwin_arm64.zip"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 21462234,
       "digest": "sha256:8bba7f70b785572b549805adc5f4ff47668f24300cf536c8baad24ccdca76103",
-      "download_count": 15,
+      "download_count": 19,
       "created_at": "2026-12-15T18:08:25Z",
       "updated_at": "2026-12-15T18:08:27Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_linux_amd64.deb"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 21474474,
       "digest": "sha256:2804af9973371c8c572085f33614b3f3b47006006e0832df5e43fc7efe630ebf",
-      "download_count": 107,
+      "download_count": 129,
       "created_at": "2026-12-15T18:08:21Z",
       "updated_at": "2026-12-15T18:08:22Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_linux_amd64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 19259785,
       "digest": "sha256:f5d111d3ed13da680e1b9d81d1fb23d48c3d4a50ddd92ed2e9842af1ec4718c6",
-      "download_count": 26,
+      "download_count": 36,
       "created_at": "2026-12-15T18:08:21Z",
       "updated_at": "2026-12-15T18:08:22Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_linux_arm64.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 22165893,
       "digest": "sha256:1f809beab8ae07aac0fe3ad3790c3759c485913bad3b192e4202a12babae69b6",
-      "download_count": 81,
+      "download_count": 120,
       "created_at": "2026-12-15T18:08:23Z",
       "updated_at": "2026-12-15T18:08:25Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_windows_amd64.zip"
@@ -643,7 +643,7 @@
       "state": "uploaded",
       "size": 19419376,
       "digest": "sha256:43d224d8bcd70aacf89a14a4d09ceeed88658a56831b02d385217396100a9fbf",
-      "download_count": 49,
+      "download_count": 65,
       "created_at": "2026-12-15T18:08:23Z",
       "updated_at": "2026-12-15T18:08:24Z",
       "browser_download_url": "https://github.com/janosmiko/lfk/releases/download/v0.19.26/lfk_0.19.26_windows_arm64.zip"
