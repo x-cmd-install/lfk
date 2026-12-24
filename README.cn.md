@@ -14,11 +14,11 @@ x install lfk
 
 ## 代码洞察
 
-合计: **303,343** 行代码（覆盖前 5 种语言、共 **1639** 个文件）。
+合计: **303,388** 行代码（覆盖前 5 种语言、共 **1640** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 301,878 | 48,339 | 38,543 | 1633 |
+| Go | 301,923 | 48,337 | 38,555 | 1634 |
 | Json | 1,151 | 0 | 0 | 2 |
 | Yaml | 127 | 663 | 57 | 2 |
 | Makefile | 106 | 9 | 15 | 1 |
@@ -41,51 +41,51 @@ x install lfk
 
 ## 发布
 
-- **最新版本**: `v0.19.29` (2026-12-21)
-- **最近提交**: 2026-12-21
+- **最新版本**: `v0.19.30` (2026-12-23)
+- **最近提交**: 2026-12-23
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 957 · **Fork**: 42 · **开放 issue**: 152 · **贡献者**: 21
+- **Star**: 959 · **Fork**: 42 · **开放 issue**: 152 · **贡献者**: 21
 
 ## 累计统计
 
-- **发布数**: 204 · **已合并 PR**: 808 · **开放 PR**: 1 · **已关闭 issue**: 150 · **开放 issue**: 2 · **提交数**: 1321
+- **发布数**: 205 · **已合并 PR**: 810 · **开放 PR**: 1 · **已关闭 issue**: 150 · **开放 issue**: 2 · **提交数**: 1323
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 11 | 46 | 0 | 2 | 1 | 43 |
-| last60d | 2026-10-24 | 17 | 96 | 0 | 8 | 1 | 95 |
-| 90d | 2026-09-24 | 30 | 150 | 0 | 22 | 1 | 147 |
-| last180d | 2026-06-26 | 72 | 443 | 0 | 53 | 1 | 439 |
-| 360d | 2025-12-28 | 100 | 808 | 1 | 150 | 2 | 1294 |
-| last720d | 2025-01-02 | 100 | 808 | 1 | 150 | 2 | 1321 |
+| 30d | 2026-11-24 | 10 | 48 | 0 | 2 | 1 | 45 |
+| last60d | 2026-10-25 | 18 | 98 | 0 | 8 | 1 | 97 |
+| 90d | 2026-09-25 | 30 | 150 | 0 | 21 | 1 | 149 |
+| last180d | 2026-06-27 | 73 | 445 | 0 | 53 | 1 | 441 |
+| 360d | 2025-12-29 | 100 | 810 | 1 | 150 | 2 | 1296 |
+| last720d | 2025-01-03 | 100 | 810 | 1 | 150 | 2 | 1323 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/janosmiko/lfk/releases/download/v0.19.29/checksums.txt) | 1.6 KiB | `other` |
-| [checksums.txt.sigstore](https://github.com/janosmiko/lfk/releases/download/v0.19.29/checksums.txt.sigstore) | 9.7 KiB | `other` |
-| [lfk_0.19.29_darwin_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_darwin_amd64.zip) | 20.8 MiB | `native/darwin/x64` |
-| [lfk_0.19.29_darwin_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_darwin_amd64.zip.sbom.json) | 101.0 KiB | `native/darwin/x64` |
-| [lfk_0.19.29_darwin_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_darwin_arm64.zip) | 19.3 MiB | `native/darwin/arm64` |
-| [lfk_0.19.29_darwin_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_darwin_arm64.zip.sbom.json) | 101.0 KiB | `native/darwin/arm64` |
-| [lfk_0.19.29_linux_amd64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_amd64.deb) | 20.4 MiB | `native/linux/x64` |
-| [lfk_0.19.29_linux_amd64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_amd64.rpm) | 21.2 MiB | `native/linux/x64` |
-| [lfk_0.19.29_linux_amd64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_amd64.tar.gz) | 20.4 MiB | `native/linux/x64` |
-| [lfk_0.19.29_linux_amd64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_amd64.tar.gz.sbom.json) | 101.1 KiB | `native/linux/x64` |
-| [lfk_0.19.29_linux_arm64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_arm64.deb) | 18.3 MiB | `native/linux/arm64` |
-| [lfk_0.19.29_linux_arm64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_arm64.rpm) | 18.9 MiB | `native/linux/arm64` |
-| [lfk_0.19.29_linux_arm64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_arm64.tar.gz) | 18.3 MiB | `native/linux/arm64` |
-| [lfk_0.19.29_linux_arm64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_linux_arm64.tar.gz.sbom.json) | 101.1 KiB | `native/linux/arm64` |
-| [lfk_0.19.29_windows_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_amd64.zip) | 21.1 MiB | `native/win/x64` |
-| [lfk_0.19.29_windows_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_amd64.zip.sbom.json) | 102.5 KiB | `native/win/x64` |
-| [lfk_0.19.29_windows_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_arm64.zip) | 18.4 MiB | `native/win/arm64` |
-| [lfk_0.19.29_windows_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.29/lfk_0.19.29_windows_arm64.zip.sbom.json) | 102.5 KiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/janosmiko/lfk/releases/download/v0.19.30/checksums.txt) | 1.6 KiB | `other` |
+| [checksums.txt.sigstore](https://github.com/janosmiko/lfk/releases/download/v0.19.30/checksums.txt.sigstore) | 9.8 KiB | `other` |
+| [lfk_0.19.30_darwin_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_darwin_amd64.zip) | 20.9 MiB | `native/darwin/x64` |
+| [lfk_0.19.30_darwin_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_darwin_amd64.zip.sbom.json) | 101.0 KiB | `native/darwin/x64` |
+| [lfk_0.19.30_darwin_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_darwin_arm64.zip) | 19.3 MiB | `native/darwin/arm64` |
+| [lfk_0.19.30_darwin_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_darwin_arm64.zip.sbom.json) | 101.0 KiB | `native/darwin/arm64` |
+| [lfk_0.19.30_linux_amd64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_amd64.deb) | 20.4 MiB | `native/linux/x64` |
+| [lfk_0.19.30_linux_amd64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_amd64.rpm) | 21.2 MiB | `native/linux/x64` |
+| [lfk_0.19.30_linux_amd64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_amd64.tar.gz) | 20.4 MiB | `native/linux/x64` |
+| [lfk_0.19.30_linux_amd64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_amd64.tar.gz.sbom.json) | 101.1 KiB | `native/linux/x64` |
+| [lfk_0.19.30_linux_arm64.deb](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_arm64.deb) | 18.3 MiB | `native/linux/arm64` |
+| [lfk_0.19.30_linux_arm64.rpm](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_arm64.rpm) | 18.9 MiB | `native/linux/arm64` |
+| [lfk_0.19.30_linux_arm64.tar.gz](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_arm64.tar.gz) | 18.3 MiB | `native/linux/arm64` |
+| [lfk_0.19.30_linux_arm64.tar.gz.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_linux_arm64.tar.gz.sbom.json) | 101.1 KiB | `native/linux/arm64` |
+| [lfk_0.19.30_windows_amd64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_windows_amd64.zip) | 21.1 MiB | `native/win/x64` |
+| [lfk_0.19.30_windows_amd64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_windows_amd64.zip.sbom.json) | 102.5 KiB | `native/win/x64` |
+| [lfk_0.19.30_windows_arm64.zip](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_windows_arm64.zip) | 18.4 MiB | `native/win/arm64` |
+| [lfk_0.19.30_windows_arm64.zip.sbom.json](https://github.com/janosmiko/lfk/releases/download/v0.19.30/lfk_0.19.30_windows_arm64.zip.sbom.json) | 102.5 KiB | `native/win/arm64` |
 
 ## 改进这些数据
 
@@ -96,4 +96,4 @@ lfk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261223.yml` · 2026-12-23T06:26:52Z._
+_数据快照: `data/card/261224.yml` · 2026-12-24T06:37:10Z._
