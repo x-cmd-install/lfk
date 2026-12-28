@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 810 · **Open PRs**: 1 · **Closed issues**: 150 · **Open issues**: 2 · **Commits**: 1323
+- **Releases**: 205 · **Merged PRs**: 810 · **Open PRs**: 1 · **Closed issues**: 151 · **Open issues**: 1 · **Commits**: 1323
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 9 | 45 | 0 | 2 | 1 | 31 |
-| last60d | 2026-10-28 | 18 | 93 | 0 | 8 | 1 | 86 |
-| 90d | 2026-09-28 | 29 | 145 | 0 | 20 | 1 | 138 |
-| last180d | 2026-06-30 | 73 | 442 | 0 | 53 | 1 | 431 |
-| 360d | 2026-01-01 | 100 | 810 | 1 | 150 | 2 | 1296 |
-| last720d | 2025-01-06 | 100 | 810 | 1 | 150 | 2 | 1323 |
+| 30d | 2026-11-28 | 9 | 45 | 0 | 3 | 0 | 31 |
+| last60d | 2026-10-29 | 18 | 93 | 0 | 9 | 0 | 86 |
+| 90d | 2026-09-29 | 29 | 145 | 0 | 21 | 0 | 138 |
+| last180d | 2026-07-01 | 73 | 442 | 0 | 53 | 0 | 431 |
+| 360d | 2026-01-02 | 100 | 810 | 1 | 151 | 1 | 1296 |
+| last720d | 2025-01-07 | 100 | 810 | 1 | 151 | 1 | 1323 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lfk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:15:19Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:05Z._
