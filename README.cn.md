@@ -30,7 +30,7 @@ x install lfk
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 - **Contributors** (3/10) — project has 1 contributing companies or organizations -- score normalized to 3
 
@@ -42,27 +42,27 @@ x install lfk
 ## 发布
 
 - **最新版本**: `v0.19.30` (2026-12-23)
-- **最近提交**: 2026-12-23
+- **最近提交**: 2026-12-28
 - **Release 含资产**: 18 个
 
 ## 流行度
 
-- **Star**: 963 · **Fork**: 43 · **开放 issue**: 152 · **贡献者**: 21
+- **Star**: 963 · **Fork**: 42 · **开放 issue**: 152 · **贡献者**: 21
 
 ## 累计统计
 
-- **发布数**: 205 · **已合并 PR**: 810 · **开放 PR**: 1 · **已关闭 issue**: 151 · **开放 issue**: 1 · **提交数**: 1323
+- **发布数**: 205 · **已合并 PR**: 814 · **开放 PR**: 2 · **已关闭 issue**: 151 · **开放 issue**: 1 · **提交数**: 1327
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 45 | 0 | 3 | 0 | 31 |
-| last60d | 2026-10-29 | 18 | 93 | 0 | 9 | 0 | 86 |
-| 90d | 2026-09-29 | 29 | 145 | 0 | 21 | 0 | 138 |
-| last180d | 2026-07-01 | 73 | 442 | 0 | 53 | 0 | 431 |
-| 360d | 2026-01-02 | 100 | 810 | 1 | 151 | 1 | 1296 |
-| last720d | 2025-01-07 | 100 | 810 | 1 | 151 | 1 | 1323 |
+| 30d | 2026-11-29 | 9 | 49 | 1 | 2 | 0 | 35 |
+| last60d | 2026-10-30 | 18 | 97 | 1 | 9 | 0 | 90 |
+| 90d | 2026-09-30 | 29 | 146 | 1 | 19 | 0 | 142 |
+| last180d | 2026-07-02 | 73 | 444 | 1 | 53 | 0 | 435 |
+| 360d | 2026-01-03 | 100 | 814 | 2 | 151 | 1 | 1300 |
+| last720d | 2025-01-08 | 100 | 814 | 2 | 151 | 1 | 1327 |
 
 ## Release 资产
 
@@ -96,4 +96,4 @@ lfk 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261228.yml` · 2026-12-28T07:10:07Z._
+_数据快照: `data/card/261229.yml` · 2026-12-29T07:32:53Z._

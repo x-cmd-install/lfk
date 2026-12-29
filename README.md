@@ -30,7 +30,7 @@ Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 0/16 approved changesets -- score normalized to 0
+- **Code-Review** (0/10) — Found 0/12 approved changesets -- score normalized to 0
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 - **Contributors** (3/10) — project has 1 contributing companies or organizations -- score normalized to 3
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.19.30` (2026-12-23)
-- **Last commit**: 2026-12-23
+- **Last commit**: 2026-12-28
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 963 · **Forks**: 43 · **Open issues**: 152 · **Contributors**: 21
+- **Stars**: 963 · **Forks**: 42 · **Open issues**: 152 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 205 · **Merged PRs**: 810 · **Open PRs**: 1 · **Closed issues**: 151 · **Open issues**: 1 · **Commits**: 1323
+- **Releases**: 205 · **Merged PRs**: 814 · **Open PRs**: 2 · **Closed issues**: 151 · **Open issues**: 1 · **Commits**: 1327
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 9 | 45 | 0 | 3 | 0 | 31 |
-| last60d | 2026-10-29 | 18 | 93 | 0 | 9 | 0 | 86 |
-| 90d | 2026-09-29 | 29 | 145 | 0 | 21 | 0 | 138 |
-| last180d | 2026-07-01 | 73 | 442 | 0 | 53 | 0 | 431 |
-| 360d | 2026-01-02 | 100 | 810 | 1 | 151 | 1 | 1296 |
-| last720d | 2025-01-07 | 100 | 810 | 1 | 151 | 1 | 1323 |
+| 30d | 2026-11-29 | 9 | 49 | 1 | 2 | 0 | 35 |
+| last60d | 2026-10-30 | 18 | 97 | 1 | 9 | 0 | 90 |
+| 90d | 2026-09-30 | 29 | 146 | 1 | 19 | 0 | 142 |
+| last180d | 2026-07-02 | 73 | 444 | 1 | 53 | 0 | 435 |
+| 360d | 2026-01-03 | 100 | 814 | 2 | 151 | 1 | 1300 |
+| last720d | 2025-01-08 | 100 | 814 | 2 | 151 | 1 | 1327 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for lfk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:10:05Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:32:52Z._
